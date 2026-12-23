@@ -31,7 +31,8 @@ import video from '../assets/840a7e36-216e-496b-9a31-a5656b20ae2c.mp4';
 <style>
 	.video-banner {
 		width: 100%;
-		height: clamp(240px, 56.25vw, 720px);
+		height: 100vh;
+		height: 100dvh;
 		overflow: hidden;
 		background: #212529;
 	}
@@ -39,14 +40,7 @@ import video from '../assets/840a7e36-216e-496b-9a31-a5656b20ae2c.mp4';
 	.video-banner__video {
 		display: block;
 		width: 100%;
-		height: 100vh;
+		height: 100%;
 		object-fit: fill;
-	}
-
-	@media (max-width: 576px) {
-		.video-banner {
-			height: 56.25vw;
-			min-height: 180px;
-		}
 	}
 </style>
